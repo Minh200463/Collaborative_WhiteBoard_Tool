@@ -1,0 +1,6 @@
+[submodule "WhiteBoard_Backend"]
+	path = WhiteBoard_Backend
+	url = https://github.com/Minh200463/WhiteBoard_Backend.git
+[submodule "WhiteBoard_Frontend"]
+	path = WhiteBoard_Frontend
+	url = https://github.com/Minh200463/WhiteBoard_Frontend.git
